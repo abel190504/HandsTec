@@ -1,0 +1,39 @@
+Cómo Usar Este Archivo (Pasos MUY Importantes)
+Para garantizar que esto funcione, no puedes simplemente instalarlo sobre tu entorno actual. Debes crear un entorno nuevo y limpio para que no queden rastros de las bibliotecas en conflicto.
+
+Sigue estos pasos en tu terminal (en la carpeta MANOS):
+
+Desactiva tu entorno actual (si está activo):
+
+Bash
+
+deactivate
+
+Borra tu entorno virtual antiguo (para empezar de cero):
+
+Simplemente elimina la carpeta .venv de tu proyecto.
+
+Crea un entorno virtual NUEVO:
+
+Bash
+
+python -m venv .venv
+
+Activa el nuevo entorno:
+
+Bash
+
+.\.venv\Scripts\activate
+    (Tu terminal debería mostrar `(.venv)` al principio de la línea).
+
+Instala TODO desde el archivo requirements.txt:
+
+Bash
+
+pip install -r requirements.txt
+
+Esto instalará exactamente las versiones correctas de todas las bibliotecas. pip leerá el archivo y resolverá las dependencias usando las versiones que hemos fijado.
+
+Después de que termine de instalar todo, ejecuta tu lanzador de nuevo. El error de protobuf habrá desaparecido.
+
+python launcher_test.py

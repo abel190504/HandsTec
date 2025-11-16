@@ -1,0 +1,24 @@
+--- Requerimientos para la GUI del Lanzador ---
+
+PySide6
+
+--- Requerimientos para el Juego de Rehabilitación ---
+
+pygame
+opencv-python
+
+--- Requerimientos de MediaPipe y sus dependencias (FIJADAS) ---
+
+Fija las versiones de ML para evitar conflictos
+
+numpy==1.26.4          # Versión estable para TF y OpenCV
+tensorflow==2.16.1     # Versión de TensorFlow compatible
+mediapipe==0.10.14     # Versión de MediaPipe compatible con TF 2.16
+
+--- EL ARREGLO PRINCIPAL ---
+
+Forzamos protobuf a una versión 3.x para evitar el error 'runtime_version'
+
+Esta es la línea más importante.
+
+protobuf==3.20.3
